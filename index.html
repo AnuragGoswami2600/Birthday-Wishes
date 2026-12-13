@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090609">
+  <meta name="description" content="A little birthday universe made just for Shruti.">
+  <title>A Birthday Universe for Shruti ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="universe" aria-hidden="true"><div class="stars"></div><div class="glow glow-one"></div><div class="glow glow-two"></div><div id="particle-field"></div></div>
+  <header class="topbar"><a class="brand" href="#" aria-label="Birthday Universe home">♡ <span>A little universe</span></a><button class="sound-toggle" id="sound-toggle" type="button" aria-label="Turn background music on" aria-pressed="false"><span class="sound-icon" aria-hidden="true">♫</span><span class="sound-label">Sound off</span></button></header>
+  <main id="experience" aria-live="polite">
+    <section class="scene active" id="scene-1" data-scene="1" aria-labelledby="atm-title">
+      <div class="scene-inner atm-wrap"><div class="eyebrow"><span class="eyebrow-line"></span> A PRIVATE LITTLE SURPRISE <span class="eyebrow-line"></span></div><div class="atm-card glass"><div class="atm-orbit" aria-hidden="true">♡</div><p class="kicker">THE UNIVERSE HAS A SECRET</p><h1 id="atm-title">SECRET <em>LOVE</em> ATM</h1><p class="intro">A little world made just for <span data-friend-first>Shruti</span>.</p><p class="pin-prompt">Enter the birthday PIN to begin</p><div class="pin-display" id="pin-display" aria-label="PIN entry" aria-live="polite"></div><p class="pin-error" id="pin-error" role="status"></p><div class="keypad" id="keypad" aria-label="Numeric keypad"></div><button class="text-button" id="clear-pin" type="button">Clear PIN</button></div><p class="microcopy">A tiny key to a very big surprise <span>✦</span></p></div>
+    </section>
+    <section class="scene" id="scene-2" data-scene="2" aria-labelledby="welcome-title"><div class="scene-inner centered"><div class="eyebrow">A DAY AS LOVELY AS YOU</div><div class="heart-halo" aria-hidden="true">♡</div><p class="script-line">For my favourite person</p><h2 id="welcome-title">Happy Birthday,<br><span data-friend>Shruti Goswami</span> <i>♡</i></h2><p class="lead-copy">Today is not just another day. Today is the day someone incredibly special came into this world. And I made this little universe just for you.</p><div class="sparkle-row" aria-hidden="true">✧ &nbsp; ✦ &nbsp; ♡ &nbsp; ✦ &nbsp; ✧</div><button class="button primary" data-next>Step into your universe <span>→</span></button></div></section>
+    <section class="scene" id="scene-3" data-scene="3" aria-labelledby="balloon-title"><div class="scene-inner centered wide"><div class="eyebrow">FOUR LITTLE REASONS</div><h2 id="balloon-title">Pop a little <em>happiness</em></h2><p class="section-copy">Tap each balloon to find a note made just for you.</p><div class="balloon-stage" id="balloon-stage"></div><div class="balloon-progress" id="balloon-progress">0 of 4 little notes found</div><div class="unlock-note" id="balloon-unlock" hidden>Yay <span data-friend-first>Shruti</span>! You unlocked four little reasons to smile. But your biggest surprise is still waiting...</div><button class="button primary" id="balloon-continue" data-next hidden>Continue <span>→</span></button></div></section>
+    <section class="scene" id="scene-4" data-scene="4" aria-labelledby="cake-title"><div class="scene-inner centered"><div class="eyebrow">MAKE A WISH</div><h2 id="cake-title">A little birthday <em>magic</em></h2><p class="section-copy">Close your eyes, make a wish, and tap the candle.</p><div class="cake-wrap"><div class="cake-glow"></div><div class="candle" id="candle" aria-label="Lit birthday candle"><button class="flame" id="flame" type="button" aria-label="Blow out the candle"></button><span class="wick"></span></div><div class="cake cake-top"></div><div class="cake cake-middle"></div><div class="cake cake-bottom"></div><div class="cake-plate"></div><div id="smoke-field"></div></div><p class="wish-prompt" id="wish-prompt">Make a wish, <span data-friend-first>Shruti</span>!</p><p class="wish-result" id="wish-result" hidden>May every beautiful wish in your heart come true.</p><button class="button primary" data-next id="cake-continue" hidden>Keep going <span>→</span></button></div></section>
+    <section class="scene" id="scene-5" data-scene="5" aria-labelledby="flowers-title"><div class="scene-inner centered"><div class="eyebrow">A BOUQUET FOR YOU</div><h2 id="flowers-title">Forever <em>flowers</em></h2><p class="section-copy">A little garden, gathered with love.</p><div class="bouquet" aria-label="An illustrated bouquet of pink roses"><div class="bouquet-flowers"><span class="rose rose-a">✿</span><span class="rose rose-b">✿</span><span class="rose rose-c">✿</span><span class="rose rose-d">✿</span><span class="rose rose-e">✿</span><span class="leaf leaf-a">❧</span><span class="leaf leaf-b">❧</span></div><div class="stems"><i></i><i></i><i></i><i></i><i></i></div><div class="wrap"></div><div class="bow">♡</div></div><p class="flower-quote">Flowers fade, but the beautiful memories we create will always stay.</p><button class="button primary" data-next>See our little memories <span>→</span></button></div></section>
+    <section class="scene" id="scene-6" data-scene="6" aria-labelledby="memories-title">
+      <div class="scene-inner centered memories-inner">
+        <div class="eyebrow">LITTLE MOMENTS, BIG FEELINGS</div>
+        <h2 id="memories-title">Our little <em>memories</em></h2>
+        <p class="section-copy">A few of my favourite views of us.</p>
+        <div class="memory-grid" id="memory-grid" aria-label="Six favourite photos"></div>
+        <button class="button primary memories-continue" data-next>One more thing… <span>→</span></button>
+      </div>
+    </section>
+    <section class="scene" id="scene-7" data-scene="7" aria-labelledby="letter-title"><div class="scene-inner centered"><div class="eyebrow">SOMETHING FROM MY HEART</div><h2 id="letter-title">A little <em>letter</em></h2><p class="section-copy">I wrote down a few things I hope you always remember.</p><button class="envelope" id="envelope" type="button" aria-label="Open your birthday letter"><span class="envelope-back"></span><span class="letter-paper"><span class="letter-label">A letter for you</span><span class="letter-heart">♡</span></span><span class="envelope-flap"></span><span class="envelope-front"></span><span class="envelope-seal">♡</span></button><p class="envelope-hint" id="envelope-hint">Tap the envelope to open</p><article class="letter-card glass" id="letter-card" hidden><button class="letter-close" id="letter-close" aria-label="Close letter" type="button">×</button><div class="letter-content" id="letter-content"></div></article><button class="button primary" data-next id="letter-continue" hidden>Open your final surprise <span>→</span></button></div></section>
+    <section class="scene" id="scene-8" data-scene="8" aria-labelledby="final-title"><div class="scene-inner centered"><div class="eyebrow">THE LAST LITTLE SURPRISE</div><p class="script-line">With all my love</p><h2 id="final-title">You're My Favourite<br>Person, <span data-friend-first>Shruti</span> <i>❤️</i></h2><p class="lead-copy final-copy">May your life always be filled with happiness, beautiful dreams, endless smiles, and countless reasons to celebrate. Happy Birthday, my love!</p><div class="gift-wrap"><button class="gift" id="gift" type="button" aria-label="Open your birthday gift"><span class="gift-lid"></span><span class="gift-box"></span><span class="gift-ribbon-v"></span><span class="gift-ribbon-h"></span><span class="gift-bow"></span><span class="gift-heart">♡</span></button><div class="gift-sparkles" id="gift-sparkles" aria-hidden="true"></div></div><p class="gift-hint" id="gift-hint">There is one last thing for you… tap to open</p><div class="final-date" id="final-message" hidden><span data-birthday>24 DECEMBER</span><strong>HAPPY BIRTHDAY<br><span data-friend>SHRUTI GOSWAMI</span> ♡</strong></div><button class="button secondary" id="replay" type="button">↺ &nbsp; Replay our little universe</button></div></section>
+  </main>
+  <dialog class="memory-lightbox" id="memory-lightbox" aria-label="Photo viewer">
+    <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Close photo viewer">×</button>
+    <button class="lightbox-arrow lightbox-prev" id="lightbox-prev" type="button" aria-label="Previous photo">‹</button>
+    <figure class="lightbox-figure">
+      <img id="lightbox-image" alt="">
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+    <button class="lightbox-arrow lightbox-next" id="lightbox-next" type="button" aria-label="Next photo">›</button>
+    <p class="lightbox-count" id="lightbox-count" aria-live="polite"></p>
+  </dialog>
+  <nav class="scene-nav" aria-label="Experience progress"><span id="scene-counter">01 <i>/</i> 08</span><div class="progress-track"><span id="progress-fill"></span></div><span class="nav-label" id="scene-label">The secret</span></nav>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="confetti-layer" id="confetti-layer" aria-hidden="true"></div>
+</body>
+</html>
