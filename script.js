@@ -12,8 +12,8 @@ const CONFIG = {
   letter: `Dear Shruti,\n\nI don't know how to explain how special you are to me in just a few words.\n\nYour smile, your little talks, and the moments we share mean more than you know.\n\nOn your birthday, I wish you happiness, success, peace, and everything your heart desires.\n\nAlways keep smiling and never stop being the beautiful person you are.\n\nHappy Birthday, my love. ❤️\n\nWith lots of love,\nAnurag`,
   // These six real photos are selected from assets/photos/.
   memories: [
-    { src: 'assets/photos/Memory-1.jpeg', alt: 'Shruti and Anurag sharing a close moment', caption: 'My favourite place is right beside you. ♡' },
-    { src: 'assets/photos/Memory-2.jpeg', alt: 'Shruti and Anurag looking at each other', caption: 'A moment I’ll keep close to my heart. ♡' },
+    { src: 'Memory-1.jpeg', alt: 'Shruti and Anurag sharing a close moment', caption: 'My favourite place is right beside you. ♡' },
+    { src: 'Memory-2.jpeg', alt: 'Shruti and Anurag looking at each other', caption: 'A moment I’ll keep close to my heart. ♡' },
     { src: 'assets/photos/Memory-3.jpeg', alt: 'Shruti and Anurag standing together', caption: 'Every day feels brighter with you. ♡' },
     { src: 'assets/photos/Memory-4.jpeg', alt: 'A close portrait of Shruti and Anurag', caption: 'Your smile is a little bit of magic. ♡' },
     { src: 'assets/photos/Memory-5.jpeg', alt: 'Shruti smiling in a blue and white outfit', caption: 'So grateful for the love we share. ♡' },
