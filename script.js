@@ -14,10 +14,10 @@ const CONFIG = {
   memories: [
     { src: 'Memory-1.jpeg', alt: 'Shruti and Anurag sharing a close moment', caption: 'My favourite place is right beside you. ♡' },
     { src: 'Memory-2.jpeg', alt: 'Shruti and Anurag looking at each other', caption: 'A moment I’ll keep close to my heart. ♡' },
-    { src: 'assets/photos/Memory-3.jpeg', alt: 'Shruti and Anurag standing together', caption: 'Every day feels brighter with you. ♡' },
-    { src: 'assets/photos/Memory-4.jpeg', alt: 'A close portrait of Shruti and Anurag', caption: 'Your smile is a little bit of magic. ♡' },
-    { src: 'assets/photos/Memory-5.jpeg', alt: 'Shruti smiling in a blue and white outfit', caption: 'So grateful for the love we share. ♡' },
-    { src: 'assets/photos/Memory-6.jpeg', alt: 'Shruti in a red outfit', caption: 'You make my world feel more beautiful. ♡' }
+    { src: 'Memory-3.jpeg', alt: 'Shruti and Anurag standing together', caption: 'Every day feels brighter with you. ♡' },
+    { src: 'Memory-4.jpeg', alt: 'A close portrait of Shruti and Anurag', caption: 'Your smile is a little bit of magic. ♡' },
+    { src: 'Memory-5.jpeg', alt: 'Shruti smiling in a blue and white outfit', caption: 'So grateful for the love we share. ♡' },
+    { src: 'Memory-6.jpeg', alt: 'Shruti in a red outfit', caption: 'You make my world feel more beautiful. ♡' }
   ],
 };
 
